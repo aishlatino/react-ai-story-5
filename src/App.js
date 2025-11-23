@@ -4,7 +4,7 @@ import { Upload, BookOpen, Sparkles, Download, Wand2, Camera, Loader2, Star, Scr
 // ==========================================
 // 🛑 PASTE YOUR API KEY HERE
 // ==========================================
-const apiKey = ""; 
+const apiKey = "AIzaSyA9b6hO_2k5iu_o5pbwffNcoU7zxD6dXPU"; 
 // ==========================================
 
 
